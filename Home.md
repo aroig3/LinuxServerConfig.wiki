@@ -1,1 +1,1 @@
-Welcome to the LinuxServerConfig wiki!
+Welcome to the LinuxServerConfig wiki
