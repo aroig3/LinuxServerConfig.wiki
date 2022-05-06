@@ -20,3 +20,18 @@
 
 ![image](https://user-images.githubusercontent.com/101899182/167148507-cec2f9b3-33b4-4f5b-9e5d-ec2b456d2c0b.png)
 
+
+-Ara ja tenim el webmin instal·lat i configurat. Entrarem en ell anant al navegador i posant el següent: https://IP_SERVIDOR:PORT_WEBMIN.
+
+![image](https://user-images.githubusercontent.com/101899182/167149023-11f4c1f9-9679-4ee1-82bd-87b7bdb27d08.png)
+
+-Com podem veure, hem pogut entrar al webmin.
+
+![image](https://user-images.githubusercontent.com/101899182/167149121-5dbfbdf6-dbd1-4eb4-b616-249482b13ada.png)
+
+
+-Per acabar, anirem a canviar el port. Li posem el port 8000.
+
+![image](https://user-images.githubusercontent.com/101899182/167149211-7b100764-c13a-42da-be09-a9076084a2c5.png)
+
+
