@@ -25,6 +25,10 @@
 
 ![image](https://user-images.githubusercontent.com/101899182/167186616-90d38339-8f9b-49d1-9535-c246137ed1ab.png)
 
+-Haurem de crear un usuari públic per fer la prova.
+
+![image](https://user-images.githubusercontent.com/101899182/167191691-4baebdb3-4400-4c2b-bab2-7cd05e935536.png)
+
 
 
 
