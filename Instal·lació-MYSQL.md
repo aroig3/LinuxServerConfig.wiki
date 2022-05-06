@@ -22,3 +22,9 @@
 
 ![image](https://user-images.githubusercontent.com/101899182/167150479-fe18ecc7-b0c8-4506-8281-e1572d33e542.png)
 
+-Per acabar, anirem a canviar el port del servei. Anirem al fitxer de configuració següent: etc/mysql/mysql.conf.d/mysqld.conf. Li posarem el port 8005.
+
+![image](https://user-images.githubusercontent.com/101899182/167150845-5d6601dc-adc1-4f3a-9666-e9aa075f7c92.png)
+
+
+
