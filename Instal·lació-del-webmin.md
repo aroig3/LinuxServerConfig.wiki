@@ -34,4 +34,8 @@
 
 ![image](https://user-images.githubusercontent.com/101899182/167149211-7b100764-c13a-42da-be09-a9076084a2c5.png)
 
+-A dins el webmin també canviarem el port que escolta. Després reiniciem el servei.
+
+![image](https://user-images.githubusercontent.com/101899182/167252143-ae267bfb-7b85-4d0e-a4bb-6c1f653b23fc.png)
+
 
